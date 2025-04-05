@@ -12,3 +12,4 @@ Links
 * [SymPy Wiki Pages](https://github.com/sympy/sympy/wiki/Home)
 * [SymPy Contributing](https://docs.sympy.org/dev/contributing/)
 * [SymPy Setup a Development Environment](https://docs.sympy.org/dev/contributing/new-contributors-guide/dev-setup.html)
+* [Lcapy Installation for Development](https://lcapy.readthedocs.io/en/latest/install.html#installation-for-development)
