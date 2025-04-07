@@ -1,7 +1,7 @@
 Contributing
 ============
 
-## One way
+# One way
 
 One way to contribute is to fork the repository on GitHub and make contributions 
 through Pull Requests (PR) to the upstream for feature (or bug-fix) branches on
