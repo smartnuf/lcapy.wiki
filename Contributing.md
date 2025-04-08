@@ -1,5 +1,5 @@
-Contributing
-============
+How to Contribute
+=================
 
 # One way
 
