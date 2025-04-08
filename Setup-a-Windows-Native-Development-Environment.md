@@ -17,12 +17,14 @@ scoop install main/ghostscript
 ```
 scoop install main/miktex
 ```
-This supplies `pdftex` used for drawing schematics.
+This supplies `pdftex` tool and `circuitikz` latex package that
+are used for drawing schematics.
 * Open the MikTex console, and check for updates
 ```
 miktex
 ```
-Click the Check for Updates button, and then from the Updates tab apply the updates.
+Click the `Check for updates` button on the `Updates` tab, 
+and then apply the updates. 
 * Install [ImageMagick](http://www.imagemagick.org/)
 ```
 scoop install main/imagemagick
@@ -45,7 +47,7 @@ pipx ensurepath
 ```
 pipx install spyder
 ```
-* Install Git(https://git-scm.com/)
+* Install [Git](https://git-scm.com/)
 ```
 scoop install main/git
 ```
