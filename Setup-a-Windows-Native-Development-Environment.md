@@ -8,6 +8,63 @@ To develop with native tools on a Windows 11 host, you can use f.e.
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
 ```
+* Install ghostscript :
+```
+scoop bucket add main
+scoop install main/ghostscript
+```
+* Install ImageMagic
+```
+scoop install main/imagemagick
+```
+* Install MikTex
+```
+scoop install main/miktex
+```
+This supplies `pdftex` used for drawing schematics.
+* Open the MikTex console, and check for updates
+```
+miktex
+```
+Click the Check for Updates button, and then from the Updates tab apply the updates.
+* Instal Python, if you haven't already
+```
+scoop install main/python
+```
+    * Run the registry command suggested by the installer to allow aps to find python.
+* Install Pipx
+```
+scoop install main/pipx
+```
+* Install JupyterLab
+```
+pipx install jupyterlab
+pipx ensurepath
+```
+* Install Spyder
+```
+pipx install spyder
+```
+* Install git
+```
+scoop install main/git
+```
+    * Alternatively [TortoiseGit](https://tortoisegit.org/) 
+is useful on windows. It is also available from community 
+buckets on [Scoop](https://scoop.sh/#/apps?q=tortoisegit&o=false)
 
+This concludes the installation of tools for a windows native platform. 
+We can now proceed to clone the source and create a virtual environment
+with [venv](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/).
 
-
+** Links
+* [Scoop](https://scoop.sh/)
+* [installation guide](https://lcapy.readthedocs.io/en/latest/install.html).
+    * [Ghostscript](http://www.ghostscript.com/)
+    * [MikTeX](https://miktex.org/)
+    * [CircuiTikZ](https://circuitikz.github.io/circuitikz/) 
+    * [ImageMagick](http://www.imagemagick.org/)
+    * [Pipx](https://github.com/pypa/pipx)
+    * [Git](https://git-scm.com/)
+    * [Git Guides](https://github.com/git-guides)
+    * [venv](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/)
