@@ -1,4 +1,4 @@
-# For a Windows 11 host
+# For a Windows 11 Host
 
 To develop with native tools on a Windows 11 host, you can use f.e.
 [Scoop](https://scoop.sh/) to install some tools:
@@ -59,7 +59,7 @@ This concludes the installation of tools for a windows native platform.
 We can now proceed to clone the source and create a virtual environment
 with [venv](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/).
 
-** Links
+## Links
 * [Scoop](https://scoop.sh/)
 * [Lcapy General Installation Guide](https://lcapy.readthedocs.io/en/latest/install.html).
     * [Ghostscript](http://www.ghostscript.com/)
