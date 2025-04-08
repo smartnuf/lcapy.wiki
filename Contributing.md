@@ -17,7 +17,7 @@ If you don't have one already you'l need to
 Go to the [Lcapy upstream GitHub repository](https://github.com/mph-/lcapy) click the "Fork" button. 
 This creates a copy of the repository under your GitHub account.
 
-## Disable pushes to the main branch
+## Disable pushes to the master branch
 
 If you keep your fork's master branch in sync with the upstream 
 it will be easier to maintain PR and re-base your feature (or bug-fix) 
