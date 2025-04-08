@@ -26,35 +26,23 @@ make their way to your master branch only by way of fetches of commits
 to the upstream.
 
 You can set up branch protection rules on GitHub to prevent direct 
-pushes to the master branch. This ensures that you (and your collaborators can only push changes to feature branches.
-Go to your fork's repository on GitHub.
-Navigate to Settings > Branches.
-Under Branch protection rules, click Add rule.
-Set the branch name pattern to main.
-Check the options to Require pull request reviews before merging and Restrict who can push to matching branches.
-***
-
+pushes to the master branch. This ensures that you (and your 
+collaborators) can only push changes to feature branches.
+* Go to your fork's repository on GitHub.
+* Navigate to Settings > Branches.
+* Under Branch protection rules, click Add rule.
+* Set the branch name pattern to master.
 
 ## Setup a development platform
 
 You can use a local machine, with, f.e., a (Linux) Ubuntu, Mac OS, or Windows OS 
-with some tools to host a development environment.
+with some tools to host a development environment. There are choices here :
 
-### For a Windows 11 host
+* [](Setup-a-Windows-Native-Development-Environment)
 
-To develop with native tools on a Windows 11 host, you can use f.e.
-[Scoop](https://scoop.sh/) to install some tools:
-
-* Open a PowerShell Terminal and on the command line issue
-* ```
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
-Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
-```
-``
-to install the tools you need.
 ## Clone the fork locally
 
-Install On your development
+## Install On your development
 
 ## References
 * [Create an account on GitHub](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github)
