@@ -7,8 +7,8 @@ Welcome to the lcapy wiki
 useful. 
 
 Some pages here are
-* [Contributing](../Contributing)
-    * [Setup a Windows Native Development Platform](../Setup-a-Windows-Native-Development-Platform)
+* [Contributing](Contributing)
+    * [Setup a Windows Native Development Platform](Setup-a-Windows-Native-Development-Platform)
 
 Links
 =====
