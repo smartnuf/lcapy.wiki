@@ -3,9 +3,12 @@ Welcome to the lcapy wiki
 
 * Feel free to edit this page.
 * Any orphaned pages on this can be found [here](https://github.com/smartnuf/lcapy/wiki/_pages>).
-* You may find SymPy's documentation for contributors useful. Follow the links below to some 
-material that may be useful for new contributors to lcapy.
+* You may find [SymPy's documentation for contributors](https://docs.sympy.org/dev/contributing/) 
+useful. 
 
+Some pages here are
+* [Contributing](../Contributing)
+    * [Setup a Windows Native Development Platform](../Setup-a-Windows-Native-Development-Platform)
 Links
 =====
 
