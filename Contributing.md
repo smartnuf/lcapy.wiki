@@ -42,7 +42,12 @@ with some tools to host a development environment. There are choices here :
 
 ## Clone the fork locally
 
+* [Clone your Fork Locally](Clone-your-Fork-Locally)
+
 ## Install On your Development Platform
+
+* Create a virtual environment in your workspace
+
 
 ## References
 * [Create an account on GitHub](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github)
