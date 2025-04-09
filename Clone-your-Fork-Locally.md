@@ -10,8 +10,8 @@ See [Git Guides](https://github.com/git-guides).
 ```
 git switch -c <branch-name>
 ```
-You can push changes to your fork for a new features
-or bug-fix in this branch, and later issue a Pull 
-Request (PR) to the upstream project to get your 
-changes into the main development stream.
+You can later push changes to your fork for a new 
+features or bug-fix in this branch, and later still
+issue a Pull Request (PR) to the upstream project 
+to get your changes into the main development stream.
 
