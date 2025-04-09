@@ -54,6 +54,16 @@ scoop install main/git
 * Alternatively [TortoiseGit](https://tortoisegit.org/) is useful 
 on windows. It is also available from 
 [Community Buckets on Scoop](https://scoop.sh/#/apps?q=tortoisegit&o=false)
+* Download and install [GTK+3 Runtime](https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer)
+This will supply [cairo](https://www.cairographics.org/) 
+for rendering images when building the docs.
+```
+$shell = New-Object -ComObject Shell.Application
+$downloads = $shell.Namespace('shell:Downloads').Self.Path
+cd $downloads
+curl https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer/releases/download/2022-01-04/gtk3-runtime-3.24.31-2022-01-04-ts-win64.exe
+.\gtk3-runtime-3.24.31-2022-01-04-ts-win64.exe
+```
 
 This concludes the installation of tools for a windows native platform. 
 We can now proceed to clone the source and create a virtual environment
@@ -70,3 +80,7 @@ with [venv](https://packaging.python.org/en/latest/guides/installing-using-pip-a
 * [Git](https://git-scm.com/)
 * [Git Guides](https://github.com/git-guides)
 * [venv](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/)
+* [cairo](https://www.cairographics.org/)
+* [cairo](https://www.cairographics.org/)
+* [GTK](https://www.gtk.org/)
+* [GTK+3 Runtime](https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer)
