@@ -38,7 +38,7 @@ collaborators) can only push changes to feature branches.
 You can use a local machine, with, f.e., a (Linux) Ubuntu, Mac OS, or Windows OS 
 with some tools to host a development environment. There are choices here :
 
-* [Setup a Windows Native Development Platform](../Setup-a-Windows-Native-Development-Platfrom)
+* [Setup a Windows Native Development Platform](../Setup-a-Windows-Native-Development-Platform)
 
 ## Clone the fork locally
 
