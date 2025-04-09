@@ -38,11 +38,11 @@ collaborators) can only push changes to feature branches.
 You can use a local machine, with, f.e., a (Linux) Ubuntu, Mac OS, or Windows OS 
 with some tools to host a development environment. There are choices here :
 
-* [Setup a Windows Native Development Environment](../Setup-a-Windows-Native-Development-Environment)
+* [Setup a Windows Native Development Platform](../Setup-a-Windows-Native-Development-Platfrom)
 
 ## Clone the fork locally
 
-## Install On your development
+## Install On your Development Platform
 
 ## References
 * [Create an account on GitHub](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github)
