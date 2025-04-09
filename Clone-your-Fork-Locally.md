@@ -2,6 +2,9 @@ Create a local workspace
 ========================
 
 * Clone your fork on your development host using git.
+```
+git clone <url>
+```
 See [Git Guides](https://github.com/git-guides).
 * Create a branch on your clone and switch to it.
 ```
