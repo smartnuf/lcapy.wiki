@@ -66,8 +66,6 @@ curl https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer/r
 ```
 
 This concludes the installation of tools for a windows native platform. 
-We can now proceed to clone the source and create a virtual environment
-with [venv](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/).
 
 ## Links
 * [Scoop](https://scoop.sh/)
@@ -79,7 +77,6 @@ with [venv](https://packaging.python.org/en/latest/guides/installing-using-pip-a
 * [Pipx](https://github.com/pypa/pipx)
 * [Git](https://git-scm.com/)
 * [Git Guides](https://github.com/git-guides)
-* [cairo](https://www.cairographics.org/)
 * [cairo](https://www.cairographics.org/)
 * [GTK](https://www.gtk.org/)
 * [GTK+3 Runtime](https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer)
