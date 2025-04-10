@@ -93,7 +93,10 @@ Invoke-WebRequest -Uri "https://github.com/tschoonj/GTK-for-Windows-Runtime-Envi
 ```
 The default options of the GTK installer dialogue are fine.
 
-## Install [Cairo](https://www.cairographics.org/)
+## Install [PyCairo](https://pypi.org/project/pycairo/) -- the python bindings for Cairo
+```
+pip install pycairo
+```
 
 This concludes the installation of tools for a windows native platform. 
 
@@ -107,7 +110,7 @@ This concludes the installation of tools for a windows native platform.
 * [Pipx](https://github.com/pypa/pipx)
 * [Git](https://git-scm.com/)
 * [Git Guides](https://github.com/git-guides)
+* [Cairo](https://www.cairographics.org/)
 * [GTK](https://www.gtk.org/)
 * [GTK+3 Runtime](https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer)
-* [Cairo](https://www.cairographics.org/)
 * [venv](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/)
