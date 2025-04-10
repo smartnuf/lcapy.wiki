@@ -38,15 +38,13 @@ collaborators) can only push changes to feature branches.
 You can use a local machine, with, f.e., a (Linux) Ubuntu, Mac OS, or Windows OS 
 with some tools to host a development environment. There are choices here :
 
-* [Setup a Windows Native Development Platform](Setup-a-Windows-Native-Development-Platform)
+### [Setup a Windows Native Development Platform](Setup-a-Windows-Native-Development-Platform)
 
-## Clone the fork locally
+## [Clone your Fork Locally](Clone-your-Fork-Locally)
 
 Use your preferred Git tools to your development host to clone the 
 GitHub repository of your fork. Create a feature or bug fix branch
 from master and switch to this branch.
-
-* [Clone your Fork Locally](Clone-your-Fork-Locally)
 
 ## Create a virtual environment in your workspace
 
@@ -81,8 +79,5 @@ pip install --e .[test,release,doc]
 ## References
 * [Create an account on GitHub](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github)
 * [Lcapy upstream GitHub repository](https://github.com/mph-/lcapy)
-* [Setup a Windows Native Development Platform](../Setup-a-Windows-Native-Development-Platform)
+* [Setup a Windows Native Development Platform](Setup-a-Windows-Native-Development-Platform)
 * [venv](https://github.com/smartnuf/lcapy.git)
-
-## References
-* [Create an account on GitHub](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github)
