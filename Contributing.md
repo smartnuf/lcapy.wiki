@@ -38,13 +38,13 @@ collaborators) can only push changes to feature branches.
 You can use a local machine, with, f.e., a (Linux) Ubuntu, Mac OS, or Windows OS 
 with some tools to host a development environment. There are choices here :
 
-### [Setup a Windows Native Development Platform](Setup-a-Windows-Native-Development-Platform)
+### [Windows Native](Setup-a-Windows-Native-Development-Platform)
 
-## [Clone your Fork Locally](Clone-your-Fork-Locally)
+## [Clone your Fork](Clone-your-Fork-Locally)
 
 Use your preferred Git tools to your development host to clone the 
-GitHub repository of your fork. Create a feature or bug fix branch
-from master and switch to this branch.
+GitHub repository of your fork on your development platform, and
+create and switch to a feature or bug fix branch from master.
 
 ## Create a virtual environment in your workspace
 
