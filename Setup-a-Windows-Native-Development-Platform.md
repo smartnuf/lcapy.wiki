@@ -103,10 +103,6 @@ pip install pycairo
 scoop install make
 ```
 
-## Install [coverage](https://pypi.org/project/coverage/)
-```
-pip install coverage
-```
 This concludes the installation of tools for a windows native platform. 
 
 ## Links
