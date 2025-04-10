@@ -75,6 +75,7 @@ of your source tree issue :
 
 ```
 pip install --editable .[test,release,doc]
+pip install coverage
 pip install ipykernel
 ipython kernel install --user --name=lcapy
 pip install spyder-kernels
