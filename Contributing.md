@@ -50,50 +50,39 @@ from master and switch to this branch.
 
 ## Create a virtual environment in your workspace
 
-A reasonable approach to control the python environment used for 
-development is to create a python virtual environment in the root
-of your source tree.
+You can isolate the python environment you use for development 
+from the system-wide installation, at least to the point
+of using separate control of the python packages using 
+virtual environments. 
 
-A good choice for this is [venv](https://docs.python.org/3/library/venv.html)
+A reasonable choice for this is 
+[venv](https://docs.python.org/3/library/venv.html)
+
 At the Power Shell prompt in the base of your source tree issue :
 ```
 python -m venv .venv
 ```
+
 ## Install the python dependencies in your virtual environment
 
-Although you can issue `pip install --e .[test,release]` on the
-command line in the source directory of the feature branch on the 
-cloned repository on your development host, you may prefer to isolate
-the python environment you use for development, at least to the point
-of using separate control of the python packages used in developing
-Lcapy. 
+### Activate the virtual environment
 
-You can then add the python dependencies that Lcapy uses for development. 
-These are listed in `requirements-dev.txt`, which pulls in the a base#
-set of requirements for normal use from `requirements.txt` in the source
-tree.
-
-### Install the python dependencies
-* First we activate the virtual environment. f.e from the PS prompt in the
-source tree issue :
+For example, at the Power Shell prompt in the base 
+of your source tree issue :
 ```
 .\.venv\Scripts\Activate.ps1
 ```
-* Then we use pip (which venv installed in our virtual environment) to
-install the python dependencies we need :
+
+### Install
 ```
+pip install --e .[test,release,doc]
 ```
-## 
+
 ## References
 * [Create an account on GitHub](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github)
 * [Lcapy upstream GitHub repository](https://github.com/mph-/lcapy)
 * [Setup a Windows Native Development Platform](../Setup-a-Windows-Native-Development-Platform)
 * [venv](https://github.com/smartnuf/lcapy.git)
-
-## Install On your Development Platform
-
-* Create a virtual environment in your workspace
-
 
 ## References
 * [Create an account on GitHub](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github)
