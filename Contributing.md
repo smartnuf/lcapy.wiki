@@ -72,8 +72,19 @@ of your source tree issue :
 ```
 
 ### Install python packages
+
 ```
-pip install --e .[test,release,doc]
+pip install --editable .[test,release,doc]
+pip install ipykernel
+ipython kernel install --user --name=lcapy
+pip install spyder-kernels
+echo "Your python interpreter (f.e. for Spyder preferences) is : "
+echo (python -c "import sys; print(sys.executable)")
+```
+
+### Deactivate your venv
+```
+deactivate
 ```
 
 ## References
@@ -81,3 +92,6 @@ pip install --e .[test,release,doc]
 * [Lcapy upstream GitHub repository](https://github.com/mph-/lcapy)
 * [Setup a Windows Native Development Platform](Setup-a-Windows-Native-Development-Platform)
 * [venv](https://github.com/smartnuf/lcapy.git)
+* [Lcapy install doc](https://lcapy.readthedocs.io/en/latest/install.html) 
+* [Jupyter workign with venv](https://www.geeksforgeeks.org/using-jupyter-notebook-in-virtual-environment/)
+* [Spyder working with venv](https://github.com/spyder-ide/spyder/wiki/Working-with-packages-and-environments-in-Spyder#working-with-other-environments-and-python-installations)
