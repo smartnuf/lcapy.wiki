@@ -87,9 +87,13 @@ for rendering images when building the docs.
 $shell = New-Object -ComObject Shell.Application
 $downloads = $shell.Namespace('shell:Downloads').Self.Path
 cd $downloads
-curl https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer/releases/download/2022-01-04/gtk3-runtime-3.24.31-2022-01-04-ts-win64.exe
+Invoke-WebRequest -Uri "https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer/releases/download/2022-01-04/gtk3-runtime-3.24.31-2022-01-04-ts-win64.exe" -OutFile "gtk3-runtime-3.24.31-2022-01-04-ts-win64.exe"
 .\gtk3-runtime-3.24.31-2022-01-04-ts-win64.exe
+
 ```
+The default options of the GTK installer dialogue are fine.
+
+## Install [Cairo](https://www.cairographics.org/)
 
 This concludes the installation of tools for a windows native platform. 
 
@@ -103,7 +107,7 @@ This concludes the installation of tools for a windows native platform.
 * [Pipx](https://github.com/pypa/pipx)
 * [Git](https://git-scm.com/)
 * [Git Guides](https://github.com/git-guides)
-* [cairo](https://www.cairographics.org/)
 * [GTK](https://www.gtk.org/)
 * [GTK+3 Runtime](https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer)
+* [Cairo](https://www.cairographics.org/)
 * [venv](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/)
