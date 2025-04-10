@@ -71,7 +71,7 @@ of your source tree issue :
 .\.venv\Scripts\Activate.ps1
 ```
 
-### Install
+### Install python packages
 ```
 pip install --e .[test,release,doc]
 ```
