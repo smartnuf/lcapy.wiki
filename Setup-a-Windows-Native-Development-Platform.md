@@ -1,62 +1,88 @@
 # For a Windows 11 Host
 
-To develop with native tools on a Windows 11 host, you can use f.e.
-[Scoop](https://scoop.sh/) to install some tools:
+To develop with native tools on a Windows 11 host,  some tools:
 
-* Open a PowerShell Terminal and on the command line issue :
+## Install [Scoop](https://scoop.sh/)
+
+Scoop is a convinent tool to use for installing software on
+Windows from the command line.
+
+Open a PowerShell Terminal and on the command line issue :
 ```
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
 ```
-* Install [Ghostscript](http://www.ghostscript.com/)
+
+## Install [Ghostscript](http://www.ghostscript.com/)
 ```
 scoop bucket add main
 scoop install main/ghostscript
 ```
-* Install [MikTeX](https://miktex.org/)
+
+## Install [MikTeX](https://miktex.org/)
+
 ```
 scoop install main/miktex
 ```
 This supplies `pdftex` tool and `circuitikz` latex package that
 are used for drawing schematics.
-* Open the MikTex console, and check for updates
+
+### Open the MikTex console, and check for updates
+
 ```
 miktex
 ```
+
 Click the `Check for updates` button on the `Updates` tab, 
 and then apply the updates. 
-* Install [ImageMagick](http://www.imagemagick.org/)
+
+## Install [ImageMagick](http://www.imagemagick.org/)
+
 ```
 scoop install main/imagemagick
 ```
-* Instal Python, if you haven't already
+
+## Instal Python, if you haven't already
+
 ```
 scoop install main/python
 ```
-    * Run the registry command suggested by the installer to allow aps to find python.
-* Install [Pipx](https://github.com/pypa/pipx)
+
+Run the registry command suggested by the installer to allow aps to find python.
+
+## Install [Pipx](https://github.com/pypa/pipx)
+
 ```
 scoop install main/pipx
 ```
-* Install [JupyterLab](https://jupyter.org/)
+
+## Install [JupyterLab](https://jupyter.org/)
+
 ```
 pipx install jupyterlab
 pipx ensurepath
 ```
-* Install [Spyder](https://www.spyder-ide.org/)
+
+## Install [Spyder](https://www.spyder-ide.org/)
+
 ```
 pipx install spyder
 ```
-* Install [Git](https://git-scm.com/)
+
+## Install [Git](https://git-scm.com/)
+
 ```
 scoop install main/git
 ```
-* Alternatively [TortoiseGit](https://tortoisegit.org/) is useful 
+Alternatively [TortoiseGit](https://tortoisegit.org/) is useful 
 on windows. It is also available from 
 [Community Buckets on Scoop](https://scoop.sh/#/apps?q=tortoisegit&o=false)
-* Download and install [GTK+3 Runtime](https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer)
+
+## Install the [GTK+3 Runtime](https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer)
+
 This will supply [cairo](https://www.cairographics.org/) 
 for rendering images when building the docs.
+
 ```
 $shell = New-Object -ComObject Shell.Application
 $downloads = $shell.Namespace('shell:Downloads').Self.Path
