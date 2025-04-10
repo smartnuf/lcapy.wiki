@@ -103,6 +103,12 @@ pip install pycairo
 scoop install make
 ```
 
+## Install `gcc`, `pkg-config`, and `cmake`
+This are needed to `pip install PyGObject`, which is needed for
+the GTK backend for `cairo` to make doc.
+```
+scoop install main/gcc main/cmake main/pkg-config
+```
 This concludes the installation of tools for a windows native platform. 
 
 ## Links
