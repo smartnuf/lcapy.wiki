@@ -98,6 +98,15 @@ The default options of the GTK installer dialogue are fine.
 pip install pycairo
 ```
 
+## Install [make](https://www.gnu.org/software/make/)
+```
+scoop install make
+```
+
+## Install [coverage](https://pypi.org/project/coverage/)
+```
+pip install coverage
+```
 This concludes the installation of tools for a windows native platform. 
 
 ## Links
@@ -113,4 +122,6 @@ This concludes the installation of tools for a windows native platform.
 * [Cairo](https://www.cairographics.org/)
 * [GTK](https://www.gtk.org/)
 * [GTK+3 Runtime](https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer)
+* [make](https://www.gnu.org/software/make/)
+* [coverage.py](https://coverage.readthedocs.io/en/7.8.0/)
 * [venv](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/)
