@@ -2,7 +2,6 @@ Welcome to the lcapy wiki
 =========================
 
 * Feel free to edit this page.
-* Any orphaned pages can be found [here](https://github.com/smartnuf/lcapy/wiki/_pages>).
 * You may find [SymPy's documentation for contributors](https://docs.sympy.org/dev/contributing/) 
 useful. 
 
