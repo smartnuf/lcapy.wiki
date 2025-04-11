@@ -91,6 +91,7 @@ deactivate
 ## References
 * [Create an account on GitHub](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github)
 * [Lcapy upstream GitHub repository](https://github.com/mph-/lcapy)
+* [coverage](https://coverage.readthedocs.io/en/7.8.0/)
 * [Setup a Windows Native Development Platform](Setup-a-Windows-Native-Development-Platform)
 * [venv](https://github.com/smartnuf/lcapy.git)
 * [Lcapy install doc](https://lcapy.readthedocs.io/en/latest/install.html) 
