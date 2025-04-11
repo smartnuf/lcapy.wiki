@@ -94,16 +94,17 @@ Expand-Archive -Path "GTK3_Gvsbuild_2025.4.0_x64.zip" -DestinationPath "C:\gtk"
 $env:Path = "C:\gtk\bin;" + $env:Path
 $env:LIB = "C:\gtk\lib;" + $env:LIB
 $env:INCLUDE = "C:\gtk\include;C:\gtk\include\cairo;C:\gtk\include\glib-2.0;C:\gtk\include\gobject-introspection-1.0;C:\gtk\lib\glib-2.0\include;" + $env:INCLUDE
+$env:GI_TYPELIB_PATH="C:\gtk\lib\girepository-1.0" # While https://github.com/wingtk/gvsbuild/issues/1544 persists
 ```
 
 ## Install [PyGObject](https://pypi.org/project/PyGObject/)
 ```
-pip install --force-reinstall (Resolve-Path C:\gtk\wheels\PyGObject*.whl)
+pip install --force-reinstall (Resolve-Path C:\gtk\wheels\PyGObject*.whl) # while https://gitlab.gnome.org/GNOME/pygobject/-/issues/545 persists
 ```
 
 ## Install [PyCairo](https://pypi.org/project/pycairo/)
 ```
-pip install --force-reinstall (Resolve-Path C:\gtk\wheels\pycairo*.whl)
+pip install --force-reinstall (Resolve-Path C:\gtk\wheels\pycairo*.whl) # while https://gitlab.gnome.org/GNOME/pygobject/-/issues/545 persists
 ```
 
 ## Install [make](https://www.gnu.org/software/make/)
