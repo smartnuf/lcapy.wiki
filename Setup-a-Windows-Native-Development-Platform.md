@@ -78,24 +78,32 @@ Alternatively [TortoiseGit](https://tortoisegit.org/) is useful
 on windows. It is also available from 
 [Community Buckets on Scoop](https://scoop.sh/#/apps?q=tortoisegit&o=false)
 
-## Install the [GTK+3 Runtime](https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer)
+## Install [GTK3-gvsbuild](https://github.com/wingtk/gvsbuild)
 
-This will supply [cairo](https://www.cairographics.org/) 
-for rendering images when building the docs.
+This supplies [GTK3](https://www.gtk.org/), [Cairo](https://www.cairographics.org/), 
+[PyGObject](https://pypi.org/project/PyGObject/), and 
+[PyCairo](https://pypi.org/project/pycairo/), and all 
+their dependencies used to render images when building the docs.
 
 ```
 $shell = New-Object -ComObject Shell.Application
 $downloads = $shell.Namespace('shell:Downloads').Self.Path
 cd $downloads
-Invoke-WebRequest -Uri "https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer/releases/download/2022-01-04/gtk3-runtime-3.24.31-2022-01-04-ts-win64.exe" -OutFile "gtk3-runtime-3.24.31-2022-01-04-ts-win64.exe"
-.\gtk3-runtime-3.24.31-2022-01-04-ts-win64.exe
-
+Invoke-WebRequest -Uri "https://github.com/wingtk/gvsbuild/releases/download/2025.4.0/GTK3_Gvsbuild_2025.4.0_x64.zip" -OutFile "GTK3_Gvsbuild_2025.4.0_x64.zip"
+Expand-Archive -Path "GTK3_Gvsbuild_2025.4.0_x64.zip" -DestinationPath "C:\gtk"
+$env:Path = "C:\gtk\bin;" + $env:Path
+$env:LIB = "C:\gtk\lib;" + $env:LIB
+$env:INCLUDE = "C:\gtk\include;C:\gtk\include\cairo;C:\gtk\include\glib-2.0;C:\gtk\include\gobject-introspection-1.0;C:\gtk\lib\glib-2.0\include;" + $env:INCLUDE
 ```
-The default options of the GTK installer dialogue are fine.
 
-## Install [PyCairo](https://pypi.org/project/pycairo/) -- the python bindings for Cairo
+## Install [PyGObject](https://pypi.org/project/PyGObject/)
 ```
-pip install pycairo
+pip install --force-reinstall (Resolve-Path C:\gtk\wheels\PyGObject*.whl)
+```
+
+## Install [PyCairo](https://pypi.org/project/pycairo/)
+```
+pip install --force-reinstall (Resolve-Path C:\gtk\wheels\pycairo*.whl)
 ```
 
 ## Install [make](https://www.gnu.org/software/make/)
@@ -103,12 +111,6 @@ pip install pycairo
 scoop install make
 ```
 
-## Install `gcc`, `pkg-config`, and `cmake`
-This are needed to `pip install PyGObject`, which is needed for
-the GTK backend for `cairo` to make doc.
-```
-scoop install main/gcc main/cmake main/pkg-config
-```
 This concludes the installation of tools for a windows native platform. 
 
 ## Links
@@ -123,7 +125,5 @@ This concludes the installation of tools for a windows native platform.
 * [Git Guides](https://github.com/git-guides)
 * [Cairo](https://www.cairographics.org/)
 * [GTK](https://www.gtk.org/)
-* [GTK+3 Runtime](https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer)
+* [GTK3-gvsbuild](https://github.com/wingtk/gvsbuild)
 * [make](https://www.gnu.org/software/make/)
-* [coverage.py](https://coverage.readthedocs.io/en/7.8.0/)
-* [venv](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/)
